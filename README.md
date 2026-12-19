@@ -30,56 +30,6 @@ Alongside this, I work on machine learning projects spanning recommendation syst
 
 ---
 
-### Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### NextScene — Recommendation System
-
-A recommendation platform powered by a PyTorch transformer trained on MovieLens 20M. Combines vector retrieval and ranking with a Next.js frontend and FastAPI backend. Reduced API latency from **840 ms to 290 ms**.
-
-`Next.js` `FastAPI` `PostgreSQL` `PyTorch` `pgvector`
-
-</td>
-
-<td width="50%" valign="top">
-
-### RAG Platform — Distributed Backend
-
-A platform for document ingestion, retrieval and generation, built around an API gateway and FastAPI microservices. Uses asynchronous processing, caching and vector search, with monitoring through Prometheus and Grafana.
-
-`FastAPI` `Redis` `Celery` `Qdrant` `Prometheus`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### NEU Surface Detect — Computer Vision
-
-A steel surface defect classification project achieving **99.07% test accuracy**. Includes experiment tracking with MLflow and an inference deployment using Kubernetes.
-
-`PyTorch` `AWS` `MLflow` `Kubernetes` `Docker`
-
-</td>
-
-<td width="50%" valign="top">
-
-### Pyrithion AI — Multi-Agent Research
-
-A research platform using specialised LLM agents for planning, retrieval, analysis and report generation. Supports document ingestion, RAG-based retrieval and Google Drive integration.
-
-`LLMs` `Multi-Agent Systems` `Qdrant` `Docker`
-
-</td>
-</tr>
-</table>
-
----
-
 ### Tech stack
 
 <p align="center">
