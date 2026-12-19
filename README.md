@@ -76,23 +76,6 @@ Alongside this, I work on machine learning projects spanning recommendation syst
 
 ---
 
-### GitHub stats
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-stats-earthbytes.vercel.app/api?username=EarthBytes&show_icons=true&theme=default&hide_border=true"
-    alt="Cate's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-stats-earthbytes.vercel.app/api/top-langs/?username=EarthBytes&layout=compact&theme=default&hide_border=true"
-    alt="Cate's most used languages"
-  />
-</p>
-
----
-
 <p align="center">
   <i>Thanks for stopping by.</i>
 </p>
