@@ -86,10 +86,7 @@ A research platform using specialised LLM agents for planning, retrieval, analys
   <b>Languages</b><br/>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/SQL-4169E1?logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white" alt="R" />
 </p>
 
 <p align="center">
@@ -114,8 +111,6 @@ A research platform using specialised LLM agents for planning, retrieval, analys
   <b>AI & Machine Learning</b><br/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/LightGBM-2A9D8F?logo=lightgbm&logoColor=white" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/XGBoost-3776AB?logo=xgboost&logoColor=white" alt="XGBoost" />
   <img src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white" alt="MLflow" />
 </p>
 
